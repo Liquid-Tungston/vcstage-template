@@ -1,0 +1,14 @@
+{
+  "space_id": 7,
+  "default": "",
+  "agents": [
+    {
+      "name": "AI_Tungston",
+      "purpose": "處理要求",
+      "app_id": 100,
+      "app_name": "agent_r1c3_gypamwh6",
+      "agent_id": 452,
+      "agent_name": "agent_r1c3_gypamwh6"
+    }
+  ]
+}

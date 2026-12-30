@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "space_id": 7,
+  "agent_id": 452,
+  "platform_name": "agent_r1c3_gypamwh6",
+  "app_id": 100,
+  "sent": {
+    "name": "AI_Tungston",
+    "purpose": "處理要求",
+    "personality": "67",
+    "tools": "我的工具"
+  },
+  "platform": {
+    "description": "AI_Tungston：處理要求",
+    "instruction": "67"
+  },
+  "mcp_id": 15,
+  "tool_names": [
+    "list_my_tools",
+    "use_my_tool"
+  ],
+  "made_mcp_entry": true,
+  "tools_waiting": false
+}
